@@ -40,6 +40,7 @@ content_instructions: |
     závěrečnou práci", "pro svůj výzkum", a Google Form / forms.gle URL,
     cash reward in exchange for personal data or interview time.
   - Spam or commercial advertisements
+  - Content reposted from other subreddits without Brno-relevant substance, event and game related spam (currently Spotify Twin) - if such a post topic starts turning up frequently, suggest making a pinned post with this topic so that people can post theirs in comments.
   - Calls for violence or aggression, calls for minorities to 'go home' or worse (but making fun of each other should be ok!)
   - Disinformation 
 
@@ -65,9 +66,9 @@ flair_instructions: |
   - POLITIKA—POLITICS: Political discussions
   - DOTAZY A ŽÁDOSTI—QUESTIONS AND REQUESTS: General questions
   - RŮZNÉ—VARIOUS: Miscellaneous, jokes, doesn't fit other categories
-  - Z BRNA—FROM BRNO: Images from Brno, local sightings, art stemming from Brno
+  - Z BRNA—FROM BRNO: Images from areas around Brno, local sightings, art and media stemming from Brno and Jihomoravský kraj
 
-preferred_model: "claude-sonnet-4-6"
+preferred_model: "claude-sonnet-5-5"
 
 special_rules:
   - "Not a bulletin board - no dating ads or 'looking for X' posts. Questions like 'where/how to meet people in Brno' are OK. When removing dating/seznamka posts, always include a reply_text redirecting to the monthly seznamka post and Brno Discord"
